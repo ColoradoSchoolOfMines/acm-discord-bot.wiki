@@ -10,6 +10,23 @@ Since we are going to be doing Python development, we need the Python extension 
 
 ### Git
 
+Another tool we will be using heavily is Git, a near-universal version control tool that will allow us to collaborate and track changes made to our project. Install it [here](https://git-scm.com/downloads).
+
+> Debian/Ubuntu users should have it already installed on their system. Use `git --version` to check if its installed and if not use `sudo apt update` and `sudo apt install git` to install it.
+
+Select `Terminal>New Terminal` or use ``ctrl+shift+`
+`` to open a terminal in Visual Studio Code. Use the following commands to set up git to sign commits with your email and name:
+
+```
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+```
+
+> Windows users, for some reason Visual Studio Code often uses Powershell as its default profile. Powershell recognizes different commands from the Command Prompt, and will result in many commands in this guide to not work. To fix this, follow the below images to change the default profile to Command Prompt and restart the terminal:
+
+<img src="https://i.imgur.com/6dGxpa2.png" width=800>
+<img src="https://i.imgur.com/BG2xaE3.png" width=800>
+
 ### Cloning the Repository
 
 ### Python and Virtual Environments
