@@ -35,7 +35,40 @@ Now open up the Source Control tab on the left of Visual Studio Code, or use `ct
 
 ### Python and Virtual Environments
 
-### Your Own Discord Testing Bot
+Install the latest version of Python [here](https://www.python.org/downloads/). Make sure that in the installation settings Python is added to the PATH, so that Windows will recognize when you use Python commands. When you are done open a terminal ``ctrl+shift+`
+`` and execute `python --version` to verify you have Python installed.
+
+> Debian/Ubuntu users use `sudo apt install python3`
+
+If you open up `requirements.txt`, you will see that our project is dependent on a handful of python libraries. You could install these directly, but I would recommend setting up a virtual environment for your project. After opening the repository in Visual Studio Code, open a terminal ``ctrl+shift+`
+`` and execute:
+```
+python -m venv environment
+```
+
+> Currently the project is expected to run on Python3.8+. Using the most recent version of Python will likely work fine, as long as you avoid the new language features added since then. If you want to avoid worrying about that, also install Python3.8 **without adding it to the PATH** and use virtualenv:
+```
+pip install virtualenv
+virtualenv -p <PATH/TO/python3.8> environment
+```
+
+Once created, use the following series of commands to activate your environment and install dependencies:
+
+Windows
+```
+environment\Scripts\activate.bat
+pip install -r requirements.txt
+```
+
+Debian/Ubuntu
+```
+source environment/bin/activate
+pip install -r requirements.txt
+```
+
+> Take note of `pip install -r requirements.txt`. You will use this command again if a commit changes requirements.txt. If you are adding or updating dependencies, use `pip freeze > requirements.txt` to change requirements.txt accordingly.
+
+### Your Discord Testing Bot
 
 ### The .env File
 
