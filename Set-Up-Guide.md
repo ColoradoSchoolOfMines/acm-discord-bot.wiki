@@ -83,9 +83,29 @@ Select the OAuth2 tab and navigate to the URL Generator. This is how you configu
 <img src="https://i.imgur.com/FKO4yGr.png" width=800>
 
 ### The .env File
-If you navigate to run.py in Visual Studio Code, there should be a run button around the top right. Click it and you should get the following error:
+If you navigate to `run.py` in Visual Studio Code, there should be a run button around the top right. Click it and you should get the following error:
 ```
 AssertionError: Can't find token "DEBUG_GUILDS" and/or ".env"
 ```
+
+The file `.env` stores environmental variables that we might not want public knowledge. A major one of these is the Discord bot token. With this token anyone can connect to the bot and run whatever code they want on it. Because of this, the token for the deployed ACMBot will be kept private and to test our code we instead use the testing bot we just created.
+
+First lets recreate the `.env file`. Make a file called `.env` in a folder called `static` inside the project directory. The static folder holds all data files that remain constant during code execution. Then paste the following template into `.env`:
+```
+# Environmental variables for project
+TOKEN=
+DEBUG_TOKEN=
+DEBUG_GUILDS=
+```
+
+Go back to the Discord Developer Portal. Under the Bot tab, select Reset Token and paste the result after `DEBUG_TOKEN=`.
+
+<img src="https://i.imgur.com/WvagFkH.png" width=800>
+
+Now run `run.py` again. The bot should now start up successfully. Stop the bot with `ctrl+c` in the terminal and you should see a new file appear called `discord.log`. Open that file and you will be able to see log data from both our code and its dependencies. You should see that the bot has connected to at least 1 guild/server, that being the testing server you invited it to. Paste the numerical guild id behind `DEBUG_GUILDS=` in .env.
+
+<img src="https://i.imgur.com/o1FWabQ.png" width=800>
+
+> DEBUG_GUILDS is a list of servers that the bot tells Discord the bot is being tested on. Slash commands will register faster on these servers, and a debug only command `/refresh` will appear, allowing parts of the bot's code to be hot reloaded while the bot is still online.
 
 ### Next Steps
