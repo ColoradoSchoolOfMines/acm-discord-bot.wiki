@@ -29,6 +29,10 @@ git config --global user.email johndoe@example.com
 
 ### Cloning the Repository
 
+Now open up the Source Control tab on the left of Visual Studio Code, or use `ctrl+shift+G`. Select `Clone Repository` and then `Clone from GitHub`. Search up this repository `ColoradoSchoolOfMines/acm-discord-bot` and clone it into a folder on your computer.
+
+> I recommend cloning repositories into `Documents/GitHub`, as it keeps things organized and consistent with GitHub Desktop
+
 ### Python and Virtual Environments
 
 ### Your Own Discord Testing Bot
