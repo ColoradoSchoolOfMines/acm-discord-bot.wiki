@@ -109,4 +109,4 @@ Now run `run.py` again. The bot should now start up successfully. Stop the bot w
 > DEBUG_GUILDS is a list of servers that the bot tells Discord the bot is being tested on. Slash commands will register faster on these servers, and a debug only command `/refresh` will appear, allowing parts of the bot's code to be hot reloaded while the bot is still online.
 
 ### Next Steps
-You should now be able to develop and test the project. Next steps would be to consult the [Pycord Guide](https://guide.pycord.dev/) for information on the project's main library, check out the example cog [Loot](https://github.com/ColoradoSchoolOfMines/acm-discord-bot/blob/master/cogs/loot.py), and create a new branch to start making contributions to the repository.
+You should now be able to develop and test the project. Next steps would be to consult the [Pycord Guide](https://guide.pycord.dev/) for information on the project's main library, check out the example cog [loot.py](https://github.com/ColoradoSchoolOfMines/acm-discord-bot/blob/master/cogs/loot.py), and create a new branch to start making contributions to the repository.
