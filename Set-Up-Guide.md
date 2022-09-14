@@ -69,7 +69,23 @@ pip install -r requirements.txt
 > Take note of `pip install -r requirements.txt`. You will use this command again if a commit changes requirements.txt. If you are adding or updating dependencies, use `pip freeze > requirements.txt` to change requirements.txt accordingly.
 
 ### Your Discord Testing Bot
+At this point you should be finished with installing and configuring software. Now all that is left is to create a test Discord bot for it to connect to. Log in to the [Discord Developer Portal](https://discord.com/developers/applications), and make a New Application:
+
+<img src="https://i.imgur.com/s9vkbzm.png" width=800>
+
+Navigate to the Bot tab and add a bot to your application. Public Bot should be set to off since we don't want other people inviting our test bot to random servers.
+
+<img src="https://i.imgur.com/GIF5LwA.png" width=800>
+
+Select the OAuth2 tab and navigate to the URL Generator. This is how you configure the permissions given to your bot from the created invite. Give the bot the below permissions and paste the resulting link into your browser to invite the bot to a testing server.
+
+<img src="https://i.imgur.com/kgW5oEV.png" width=800>
+<img src="https://i.imgur.com/FKO4yGr.png" width=800>
 
 ### The .env File
+If you navigate to run.py in Visual Studio Code, there should be a run button around the top right. Click it and you should get the following error:
+```
+AssertionError: Can't find token "DEBUG_GUILDS" and/or ".env"
+```
 
 ### Next Steps
