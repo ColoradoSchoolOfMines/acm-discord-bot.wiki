@@ -85,12 +85,12 @@ Select the OAuth2 tab and navigate to the URL Generator. This is how you configu
 ### The .env File
 If you navigate to `run.py` in Visual Studio Code, there should be a run button around the top right. Click it and you should get the following error:
 ```
-AssertionError: Can't find token "DEBUG_GUILDS" and/or ".env"
+AssertionError: The env "DEBUG_TOKEN" is unexpectedly empty
 ```
 
 The file `.env` stores environmental variables that we might not want public knowledge. A major one of these is the Discord bot token. With this token anyone can connect to the bot and run whatever code they want on it. Because of this, the token for the deployed ACMBot will be kept private and to test our code we instead use the testing bot we just created.
 
-First lets recreate the `.env file`. Make a file called `.env` in a folder called `static` inside the project directory. The static folder holds all data files that remain constant during code execution. Then paste the following template into `.env`:
+A template '.env' file should have been created automatically. Look for it in the folder `static` inside the project directory. The static folder holds all data files that remain constant during code execution. The file contents should look something like this:
 ```
 # Environmental variables for project
 TOKEN=
